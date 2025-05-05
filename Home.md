@@ -7,5 +7,5 @@ Bienvenido a la wiki del proyecto. Aquí encontrarás documentación detallada s
 - [Estrategia de Pruebas](Estrategia-de-Pruebas)
 - [Supuestos](Supuestos)
 - [Dependencias](Dependencias)
-- [Instalación y Configuración](Instalación-y-Configuración)
+- [Instalación y Configuraciones](Instalación-y-Configuraciones)
 - [Guía de Uso](Guía-de-Uso)
