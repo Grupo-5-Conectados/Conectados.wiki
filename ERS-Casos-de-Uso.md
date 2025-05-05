@@ -1,5 +1,5 @@
-# 1 Requerimiento de Negocio
-## 1.1 Contexto General
+# Requerimiento de Negocio
+## Contexto General
 En la actualidad, las personas que necesitan contratar servicios a domicilio (como gas-
 fitería, peluquería, electricidad, limpieza, entre otros) enfrentan dificultades significativas
 para encontrar profesionales confiables, disponibles y cercanos. La búsqueda se realiza
@@ -9,7 +9,8 @@ a una experiencia fragmentada, poco segura y con alto grado de incertidumbre.
 Por otro lado, muchos trabajadores independientes o prestadores de servicios no cuentan
 con una vitrina digital donde puedan mostrar su trabajo, administrar sus horarios, obtener
 visibilidad o reunir reseñas confiables que respalden su reputación.
-1.2 Objetivo del Negocio
+
+## Objetivo del Negocio
 La iniciativa "Conectados – Servicios a un Clic" busca establecer una plataforma digital
 que funcione como punto de encuentro entre la oferta y la demanda de servicios a domicilio,
 permitiendo que los usuarios encuentren de forma rápida, confiable y segura a profesionales
@@ -17,10 +18,9 @@ en distintas áreas, y que los prestadores puedan promocionar sus servicios, ges
 agenda y potenciar su reputación digital a través de reseñas verificadas.
 
 El objetivo principal es mejorar la experiencia de búsqueda, contratación y evaluación de
-servicios, resolviendo una necesidad real tanto de clientes como de trabajadores indepen-
-dientes.
+servicios, resolviendo una necesidad real tanto de clientes como de trabajadores independientes.
 
-## 2 Casos de uso
+## Casos de uso
 ### UC01 – Registrarse en la Plataforma
 Actor principal: Usuario o Prestador de Servicios
 
