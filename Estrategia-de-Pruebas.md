@@ -15,31 +15,45 @@ Esta sección describe la estrategia general utilizada para probar el proyecto.
 ##  ¿Qué se va a probar?
 
 • Registro e inicio de sesión de usuarios.
+
 • Publicación y edición de servicios.
+
 • Búsqueda con filtros.
+
 • Agendamiento y confirmación de citas.
+
 • Reseñas y calificaciones.
+
 • Paneles de usuario (cliente y prestador).
+
 • Comunicación vía WhatsApp.
+
 • Flujo de denuncias.
+
 • Reglas de negocio asociadas a agendamiento y reseñas.
 
 ## ¿Qué no se va a probar?
 • Integración con pasarelas de pago (no implementadas).
+
 • Aplicación móvil nativa (no forma parte de esta versión).
+
 • Escenarios de tráfico masivo (pruebas de carga avanzadas).
+
 • Recuperación de cuenta por correo (a definir en versiones futuras).
 
 ## Clasificación de tipos de pruebas
 • Pruebas funcionales: Validación de los casos de uso y reglas del negocio.
+
 • Pruebas no funcionales: Tiempo de respuesta, usabilidad básica, visualización
 en móviles.
 
-• Pruebas de integración: Interacción entre módulos (registro, agenda, chat, re-
-señas).
+• Pruebas de integración: Interacción entre módulos (registro, agenda, chat, reseñas).
+
 • Pruebas de aceptación: Validación de que el sistema cumple los objetivos del
 cliente.
+
 • Pruebas de frontend: Correcto despliegue, flujo de navegación, diseño responsive.
+
 • Pruebas de backend: Validación de lógica de negocio, respuestas correctas del
 servidor.
 
