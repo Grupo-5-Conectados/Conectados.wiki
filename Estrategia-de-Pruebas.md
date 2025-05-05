@@ -53,9 +53,7 @@ CP04| Editar un servicio publicado previamente |RF04
 CP05| Buscar servicios usando filtros por categoría y zona |RF05
 CP06 |Agendar un servicio disponible con un prestador| RF07
 CP07| Confirmar o rechazar una reserva como prestador| RF08
-CP08 |Iniciar contacto por WhatsApp desde el perfil del
- Prestador|
- RF09
+CP08 |Iniciar contacto por WhatsApp desde el perfil del prestador| RF09
 CP09 |Calificar un servicio luego de una cita realizada| RF10
 CP10 |Crear y enviar una denuncia sobre un servicio |RF15
 CP11 |Acceder correctamente desde un celular |RNF02
