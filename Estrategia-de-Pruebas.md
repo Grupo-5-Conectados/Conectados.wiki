@@ -7,7 +7,6 @@ Esta sección describe la estrategia general utilizada para probar el proyecto.
 - **Pruebas unitarias**: Validación de componentes individuales.
 - **Pruebas de integración**: Verificación de la interacción entre componentes.
 - **Pruebas funcionales**: Evaluación de los requisitos del sistema.
-- **Pruebas de regresión**: Asegurar que los cambios no rompen funcionalidades existentes.
 
 ## Herramientas utilizadas
 
