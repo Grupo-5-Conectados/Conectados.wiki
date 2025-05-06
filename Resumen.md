@@ -1,0 +1,5 @@
+#Resumen del proyecto
+
+“Conectados – Servicios a un Clic” es una plataforma web orientada a conectar personas que ofrecen servicios a domicilio (como peluquería, gasfitería, jardinería, entre otros) con quienes los requieren, de manera rápida, transparente y segura. El objetivo principal es facilitar la búsqueda y contratación de profesionales confiables mediante perfiles personalizados, agendas visibles, reseñas reales y canales de comunicación directa.
+
+El proyecto se enmarca como una aplicación OpenSource desarrollada en el contexto de la asignatura INF331 – Pruebas de Software de la Universidad Técnica Federico Santa María. Durante su desarrollo, se abarcan desde la especificación funcional y diseño hasta pruebas automatizadas y despliegue continuo, utilizando tecnologías modernas. El propósito es generar una solución que mejore la visibilidad de quienes prestan servicios y simplifique la experiencia de quienes los contratan, convirtiéndose en una herramienta útil y accesible para la comunidadproyecto.
