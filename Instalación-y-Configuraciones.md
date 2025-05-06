@@ -18,6 +18,13 @@ cd conectados-frontend
 npm install 
 ```
 
+# Crear Base de Datos MySQL
+Antes de iniciar el backend, debes crear una base de datos en tu servidor local de MySQL con el siguiente nombre:
+```
+CREATE DATABASE conectados;
+```
+
+
 # Variables de entorno
 Edita el archivo .env de la siguiente forma:
 
