@@ -3,6 +3,9 @@
 Bienvenido a la wiki del proyecto. Aquí encontrarás documentación detallada sobre diversos aspectos técnicos.
 
 ## Índice
+- [Resumen del proyecto](Resumen)
+- [Descripcion del trabajo realizado](Descripcion)
+- [Tecnologias de aplicación](Tecnologías)
 - [Supuestos](Supuestos)
 - [Dependencias](Dependencias)
 - [Instalación y Configuraciones](Instalación-y-Configuraciones)
