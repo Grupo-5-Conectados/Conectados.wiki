@@ -3,7 +3,7 @@
 Bienvenido a la wiki del proyecto. Aquí encontrarás documentación detallada sobre diversos aspectos técnicos.
 
 ## Índice
-- [Resumen del proyecto](Resumen)
+- [Resumen del proyecto](Resumen-del-proyecto)
 - [Descripcion del trabajo realizado](Descripcion)
 - [Tecnologias de aplicación](Tecnologías)
 - [Supuestos](Supuestos)
