@@ -4,6 +4,7 @@ Bienvenido a la wiki del proyecto. Aquí encontrarás documentación detallada s
 
 ## Índice
 - [Resumen del proyecto](Resumen-del-proyecto)
+- [Video de Presentación](Video-de-Presentación)
 - [Descripción del trabajo realizado](Descripción-del-trabajo-realizado)
 - [Tecnologías de aplicación](Tecnologías-de-aplicación)
 - [Supuestos](Supuestos)
