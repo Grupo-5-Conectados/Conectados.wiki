@@ -15,6 +15,7 @@ Bienvenido a la wiki del proyecto. Aquí encontrarás documentación detallada s
 - [ERS Requerimientos](ERS-Requerimientos)
 - [ERS Casos de Uso](ERS-Casos-de-Uso)
 - [Estrategia de Pruebas](Estrategia-de-Pruebas)
+- [Jenkins CI CD](Jenkins-CI-CD)
 
 
 
