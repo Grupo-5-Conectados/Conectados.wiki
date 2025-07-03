@@ -8,7 +8,9 @@
 - **Pruebas de Integración:** 15 casos
 
 **Herramienta utilizada:** Selenium WebDriver
+
 **Cobertura objetivo:** 80%
+
 **Porcentaje de éxito actual:** 96% (53/55 pruebas exitosas)
 
 ---
