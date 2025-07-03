@@ -29,3 +29,98 @@ Jenkins está configurado actualmente para ejecutarse de forma local mediante el
 Para lograr la integración entre Jenkins y el repositorio del proyecto, se configuraron webhooks en GitHub. Estos permiten que Jenkins sea notificado automáticamente cada vez que se realiza un cambio en el repositorio (por ejemplo, un push o una solicitud de pull).
 
 Adicionalmente, se utilizaron credenciales seguras y tokens de autenticación tanto en GitHub como en Jenkins para garantizar una comunicación segura entre ambos sistemas.
+
+## Instalar Jenkins
+
+### 🧩 PASO 1: Instalar Java 
+Descarga el JDK de Java 17 (o superior) desde Oracle o adoptium.net:
+👉 https://adoptium.net/en-GB/temurin/releases/
+
+Instálalo y agrega la variable de entorno JAVA_HOME:
+
+Abre el menú Inicio → busca "Variables de entorno" → edita la variable JAVA_HOME → apunta a:
+
+
+```
+C:\Program Files\Eclipse Adoptium\jdk-17.x.x
+```
+Agrega %JAVA_HOME%\bin al PATH.
+
+Verifica en una consola (CMD o PowerShell):
+
+
+```
+java -version
+```
+### 🧩 PASO 2: Descargar el instalador de Jenkins para Windows
+Visita la página oficial:
+👉 https://www.jenkins.io/download/
+
+
+Selecciona Windows y descarga el archivo .msi.
+
+### 🧩 PASO 3: Ejecutar el instalador de Jenkins
+Haz doble clic en el .msi descargado.
+
+Sigue el asistente:
+
+Jenkins se instalará como un servicio de Windows.
+
+Usualmente se ejecuta en el puerto 8080.
+
+Se instalará en C:\Program Files\Jenkins.
+
+### 🧩 PASO 4: Desbloquear Jenkins
+Abre tu navegador y accede a:
+
+```
+http://localhost:8080
+```
+Se te pedirá una clave de desbloqueo.
+
+Abre este archivo con un editor o en consola:
+
+```
+C:\Program Files\Jenkins\secrets\initialAdminPassword
+```
+O ejecuta en PowerShell:
+
+```
+Get-Content "C:\Program Files\Jenkins\secrets\initialAdminPassword"
+```
+Copia la clave y pégala en el navegador.
+
+### 🧩 PASO 5: Configurar Jenkins desde la interfaz web
+Selecciona "Instalar plugins sugeridos".
+
+Crea un usuario administrador.
+
+Finaliza la instalación.
+
+### 🛠️ OPCIONAL: Verificar y administrar el servicio de Jenkins
+Puedes controlar Jenkins como cualquier servicio de Windows:
+
+Abrir Servicios (Buscar: services.msc)
+
+Buscar "Jenkins"
+
+Puedes iniciar, detener o reiniciar el servicio desde ahí.
+
+### 🛠️ CAMBIO DE PUERTO (opcional)
+Si quieres cambiar el puerto (por ejemplo, del 8080 al 9090):
+
+Edita el archivo:
+
+```
+C:\Program Files\Jenkins\jenkins.xml
+```
+Busca el argumento:
+
+```
+--httpPort=8080
+```
+Cámbialo a otro puerto y reinicia el servicio Jenkins.
+
+## Evidencia de pruebas automatizadas
+
+![image](https://github.com/user-attachments/assets/9a88fc3c-cf23-441e-9c12-5f20409022cc)
