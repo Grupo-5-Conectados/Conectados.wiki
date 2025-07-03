@@ -123,4 +123,5 @@ Cámbialo a otro puerto y reinicia el servicio Jenkins.
 
 ## Evidencia de pruebas automatizadas
 
-![image](https://github.com/user-attachments/assets/9a88fc3c-cf23-441e-9c12-5f20409022cc)
+![imagen](https://github.com/user-attachments/assets/95957797-9df6-4ac5-9e3b-075c2186066d)
+
