@@ -16,6 +16,7 @@ Bienvenido a la wiki del proyecto. Aquí encontrarás documentación detallada s
 - [ERS Casos de Uso](ERS-Casos-de-Uso)
 - [Estrategia de Pruebas](Estrategia-de-Pruebas)
 - [Jenkins CI CD](Jenkins-CI-CD)
+- [Pruebas de Selenium](Pruebas-de-Selenium)
 
 
 
