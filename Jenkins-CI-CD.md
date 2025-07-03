@@ -121,7 +121,14 @@ Busca el argumento:
 ```
 Cámbialo a otro puerto y reinicia el servicio Jenkins.
 
-## Evidencia de pruebas automatizadas
+## Evidencia de Pruebas automatizadas (Builds) 
 
-![imagen](https://github.com/user-attachments/assets/95957797-9df6-4ac5-9e3b-075c2186066d)
+Para las pruebas automatizadas se debe configurar el Jenkinsfile para ejecutar las pruebas.
 
+![image](https://github.com/user-attachments/assets/dde18c14-70fb-4a51-9bc8-de4f13139d3a)
+
+![image](https://github.com/user-attachments/assets/df92c814-ccb8-4be3-bb00-f6fe2f8ab54c)
+
+![imagen](https://github.com/user-attachments/assets/37ef180c-a372-403c-ace1-1b5275cddb34)
+
+![image](https://github.com/user-attachments/assets/f7e976b4-fed3-47ca-b54b-3ddc945d725a)
